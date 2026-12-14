@@ -1,0 +1,8 @@
+{
+  "name": "Portal Usulan Penghapusan BMN - Balai Labkesmas Batam",
+  "description": "Aplikasi formulir digital dan cetak PDF resmi Usulan Penghapusan Barang Milik Negara (BMN) Balai Laboratorium Kesehatan Masyarakat Batam.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
